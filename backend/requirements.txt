@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-jose[cryptography]
+passlib[argon2]
+argon2-cffi
+sqlalchemy
+pydantic
+python-multipart
+pymysql
+onnxruntime
+opencv-python
+pillow
+numpy

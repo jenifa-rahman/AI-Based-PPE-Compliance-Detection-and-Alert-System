@@ -1,0 +1,35 @@
+.
+├── app
+│   ├── __init__.py
+│   ├── auth
+│   │   └── token.py
+│   ├── config.py
+│   ├── db
+│   │   ├── __init__.py
+│   │   ├── database.py
+│   │   ├── init_db.py
+│   │   └── models.py
+│   ├── main.py
+│   ├── models
+│   │   ├── __init__.py
+│   │   └── ppe_best.onnx
+│   ├── routes
+│   │   ├── __init__.py
+│   │   ├── auth.py
+│   │   ├── dashboard.py
+│   │   ├── detect.py
+│   │   ├── hashing.py
+│   │   ├── history.py
+│   │   └── upload.py
+│   ├── services
+│   │   └── ppe_detector.py
+│   └── utils
+│       ├── __init__.py
+│       ├── postprocessing.py
+│       └── preprocessing.py
+├── backend_structure.txt
+├── check_onnx.py
+├── ppe.db
+└── requirements.txt
+
+8 directories, 25 files
